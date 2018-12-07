@@ -1,4 +1,4 @@
-# OpenStreetCam Australia December Competition
+# OpenStreetCam Australia Competition
 
 **Telenav is excited to announce an OpenStreetCam imagery collection competition for Australia! The competition will run until the end of January. The winners will receive an Amazon gift card.**
 
