@@ -7,7 +7,7 @@
 ## How to compete
 
 * Download the free / open source OpenStreetCam app for [Android](https://play.google.com/store/apps/details?id=com.telenav.streetview) or [iOS](https://itunes.apple.com/ro/app/openstreetcam/id1089548849?mt=8).
-* Collect as many OpenStreetCam points as you can in Australia until January 31, 11:59pm UTC+12. Every image uploaded gets you points, with more points awarded for roads that are being covered for the first time or that have been surveyed infrequently.
+* Collect as many OpenStreetCam points as you can in New Zealand until January 31, 11:59pm UTC+12. Every image uploaded gets you points, with more points awarded for roads that are being covered for the first time or that have been surveyed infrequently.
 * You can see your current ranking in the app.
 * We will announce the winners on February 8!
 * The top contributor gets an $100 JB Hi-Fi gift card, the two runners up receive an $25 JB Hi-Fi gift card.
