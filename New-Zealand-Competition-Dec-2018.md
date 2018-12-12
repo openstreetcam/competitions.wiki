@@ -11,8 +11,8 @@
 * You can see your current ranking in the app.
 * We will announce the winners on February 8!
 * The top contributor gets an $100 JB Hi-Fi gift card, the two runners up receive an $25 JB Hi-Fi gift card.
-* **Additional Holiday Prize**  $25 JB Hi-Fi gift cards for the 2 contributors who collect the most points before December 24 23:59 UTC+12. Minimum 25.000 points between December 1 00:00 UTC+12 and Dec 24 23:59 UTC+12 required. 
 * You need to gather at least 100,000 points between Dec 1 and end of competition to be eligible to win.
+* **Additional Holiday Prize**  $25 JB Hi-Fi gift cards for the 2 contributors who collect the most points before December 24 23:59 UTC+12. Minimum 25.000 points between December 1 00:00 UTC+12 and Dec 24 23:59 UTC+12 required. 
 * It costs nothing to compete.
 
 ## About OpenStreetCam
