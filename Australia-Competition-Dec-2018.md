@@ -7,11 +7,12 @@
 ## How to compete
 
 * Download the free / open source OpenStreetCam app for [Android](https://play.google.com/store/apps/details?id=com.telenav.streetview) or [iOS](https://itunes.apple.com/ro/app/openstreetcam/id1089548849?mt=8).
-* Collect as many OpenStreetCam points as you can in Australia until January 31, 11:59pm UTC+10. Every image uploaded gets you points, with more points awarded for roads that are being covered for the first time or that have been surveyed infrequently.
+* Collect as many OpenStreetCam points as you can in Australia until January 31, 23:59 UTC+10. Every image uploaded gets you points, with more points awarded for roads that are being covered for the first time or that have been surveyed infrequently.
 * You can see your current ranking in the app.
 * We will announce the winners on February 8!
 * The top contributor gets an $100 Amazon gift card, the two runners up receive an $25 Amazon gift card.
 * You need to gather at least 100,000 points to be eligible to win.
+* **Additional Holiday Prize** $25 Amazon gift cards for the 2 contributors who collect the most points before December 24 23:59 UTC+10. Minimum 25.000 points between December 1 00:00 UTC+10 and Dec 24 23:59 UTC+10 required.
 * It costs nothing to compete.
 
 ## About OpenStreetCam
